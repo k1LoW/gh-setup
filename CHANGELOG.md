@@ -1,5 +1,9 @@
 # Changelog
 
+## [v1.12.1](https://github.com/k1LoW/gh-setup/compare/v1.12.0...v1.12.1) - 2027-01-01
+
+- chore(deps): bump the dependencies group across 1 directory with 2 updates by @dependabot[bot] in https://github.com/k1LoW/gh-setup/pull/227
+
 ## [v1.12.0](https://github.com/k1LoW/gh-setup/compare/v1.11.10...v1.12.0) - 2026-11-09
 
 - chore(deps): bump the dependencies group across 1 directory with 4 updates by @dependabot[bot] in https://github.com/k1LoW/gh-setup/pull/217
